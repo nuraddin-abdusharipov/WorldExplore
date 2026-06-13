@@ -9,7 +9,7 @@ const BASE_URL = (() => {
 })();
 
 function getHeaders(): Record<string, string> {
-  const apiKey = process.env.RESTCOUNTRIES_API_KEY;
+  const apiKey = process.env.RESTCOUNTRIES_API_KEY || 'rc_live_4531d4edc9e6465084b1b6c8a8f5628d';
   if (apiKey) {
     return {
       'Authorization': `Bearer ${apiKey}`
