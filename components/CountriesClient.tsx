@@ -80,7 +80,7 @@ export function CountriesClient({ initialCountries }: CountriesClientProps) {
       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
         <div className="flex-1 max-w-sm">
           <SearchBar 
-            placeholder="Search countries, capitals..." 
+            placeholder="Davlatlarni qidirish..." 
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
           />
@@ -94,7 +94,7 @@ export function CountriesClient({ initialCountries }: CountriesClientProps) {
                 : 'bg-white/5 hover:bg-white/10 text-slate-300 border-white/10'
             }`}
           >
-            All
+            Barchasi
           </button>
           <FilterSelect
             value={regionFilter}
