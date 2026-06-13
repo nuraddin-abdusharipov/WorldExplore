@@ -1,0 +1,8 @@
+{
+  "name": "WorldExplorer",
+  "description": "Professional darajadagi WorldExplorer loyihasi. Barcha davlatlar ma'lumotlari, filtrlash, qidirish va sevimlilarga qo'shish imkoniyatlari bilan. Dark Mode qo'llab-quvvatlanadi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
